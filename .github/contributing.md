@@ -87,6 +87,22 @@ Git/GitHub knowledge is assumed.  If you're wondering what a pull-request is, th
 some use <https://www.freeradius.org/documentation/freeradius-server/4.0.0/developers/github.html>
 
 
+## Use of AI
+
+All contributions must follow the [policy on AI agents](../AGENTS.md).  This covers every kind of
+contribution: code, documentation, tests, packaging, Docker and CI files, cleanups, and also defect
+reports and issues.
+
+Using AI to help you is fine.  What we do not want is the "drive by" contribution, where someone
+runs an AI tool, submits what it produced, and only later says "Oh yeah, the AI made a mistake."
+You are responsible for every pull request and issue you open, so check everything before you
+submit it.
+
+Say how you used AI in the description of the pull request or issue, and what you checked or
+tested: for example, "I used <tool> to write the changes to the Docker files, then reviewed them,
+and built the images."  You may also add a `Co-Authored-By:` line to your commits.
+
+
 ## Continuous Integration Tests (CIT)
 
 If possible include test cases in your pull-requests.
